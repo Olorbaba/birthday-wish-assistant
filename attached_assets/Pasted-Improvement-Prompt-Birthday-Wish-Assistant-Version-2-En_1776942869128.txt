@@ -1,0 +1,60 @@
+Improvement Prompt – Birthday Wish Assistant (Version 2 Enhancements)
+
+Upgrade the existing “Birthday Wish Assistant” mobile app with the following improvements:
+
+1. UI Enhancements (Emojis & Icons)
+Add a relevant emoji to section headers for better visual meaning:
+“Upcoming Birthdays” → include an emoji that suggests something coming soon (e.g., ⏳🎉📅).
+“Today’s Birthdays” → celebratory emoji (e.g., 🎉🎂).
+Ensure each major section has a clear visual identity using emojis or icons.
+2. Batch Import Feature
+Add an Import icon (📥 or similar) at the top-right corner of the app.
+This feature should allow users to:
+Upload a CSV (.csv) file containing multiple birthday records.
+CSV format should support:
+Name
+Date of Birth
+Relationship Category (Family, Friend, Colleague, etc.)
+After import:
+Automatically organize entries into categories
+Sort them into:
+Upcoming birthdays
+Today’s birthdays
+Ensure proper parsing and error handling for invalid entries
+3. Notification & Alert System (Fix + Improve)
+Ensure the birthday alert system is fully functional:
+Push notification must trigger at 12:00 AM (GMT) on each saved birthday.
+Notification should include:
+Person’s name
+Clear birthday alert message (e.g., “🎉 Today is John’s birthday!”)
+Two AI-generated message options
+Add a visual indicator inside the app showing that alerts are active (e.g., 🔔 icon or “Notifications Enabled”).
+4. AI Birthday Message Improvement
+
+Revise the message generation system with these rules:
+
+Tone should be:
+Simple, natural, and relatable
+Avoid complex vocabulary or overly formal language
+Style should feel:
+Casual
+Fun
+Emotionally engaging where appropriate
+Category-based tone refinement:
+Family → warm, loving, slightly emotional ❤️
+Close Friend → playful, funny, personal 😄
+Casual Friend → light, friendly 🙂
+Colleague → simple and respectful 👍
+Boss → polite but still human (not stiff)
+Messages must:
+Include appropriate emojis
+Sound like something a real person would actually send
+Avoid “big grammar” or robotic phrasing
+Still generate two distinct options per birthday
+5. General UX Improvement
+Ensure all features are:
+Smooth and responsive
+Easy to understand at a glance
+Use icons and emojis consistently to:
+Guide user actions
+Reduce confusion
